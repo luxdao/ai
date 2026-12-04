@@ -1,9 +1,9 @@
-module github.com/luxfi/ai
+module lux.network/ai
 
 go 1.27.1
 
 require (
-	github.com/luxfi/cc v0.1.0
+	lux.network/cc v0.1.0
 	github.com/spf13/cobra v1.10.2
 )
 

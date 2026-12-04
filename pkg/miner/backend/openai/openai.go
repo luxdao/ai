@@ -22,7 +22,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/luxfi/ai/pkg/miner/backend"
+	"lux.network/ai/pkg/miner/backend"
 )
 
 const (

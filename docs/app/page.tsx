@@ -34,7 +34,7 @@ export default function HomePage() {
               API
             </Link>
             <a
-              href="https://github.com/luxfi/ai"
+              href="https://github.com/luxdao/ai"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground hover:text-foreground transition-colors"
@@ -338,7 +338,7 @@ console.log(data.choices[0].message.content);`}
             <a href="https://docs.lux.network" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
               Docs
             </a>
-            <a href="https://github.com/luxfi/ai" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
+            <a href="https://github.com/luxdao/ai" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">
               GitHub
             </a>
             <a href="https://discord.gg/lux" target="_blank" rel="noopener noreferrer" className="hover:text-foreground">

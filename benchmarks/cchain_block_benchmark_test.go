@@ -9,11 +9,11 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/database"
-	"github.com/luxfi/database/memdb"
-	"github.com/luxfi/database/zapdb"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
+	"lux.network/database"
+	"lux.network/database/memdb"
+	"lux.network/database/zapdb"
+	"lux.network/ids"
+	"lux.network/metric"
 )
 
 // BenchmarkConfig holds configuration for database benchmarks

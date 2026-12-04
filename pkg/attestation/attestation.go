@@ -227,7 +227,7 @@ func (v *Verifier) verifyLocalGPUAttestation(att *GPUAttestation) (*DeviceStatus
 	// Structural sanity on the raw evidence envelope. The cryptographic
 	// verification — SPDM/RIM signature and measurement match against the
 	// NVIDIA-signed Reference Integrity Manifest — is NOT done here: it is
-	// the one canonical primitive in github.com/luxfi/cc/attest, reached via
+	// the one canonical primitive in lux.network/cc/attest, reached via
 	// (*Verifier).VerifyGPULocalEvidence (see verify_cc.go). This method is
 	// the trust-score POLICY that scores an already-shaped attestation whose
 	// ev.RIMVerified reflects that verification.

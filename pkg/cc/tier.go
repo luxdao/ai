@@ -10,7 +10,7 @@
 //	Tier 4 — "Standard" (non-CC): Consumer GPUs, stake-based soft attestation
 //
 // All attestation is LOCAL - no cloud dependencies (blockchain requirement).
-// See: https://github.com/luxfi/lps/blob/main/LPs/lp-5610-ai-confidential-compute-tiers.md
+// See: https://github.com/luxdao/lps/blob/main/LPs/lp-5610-ai-confidential-compute-tiers.md
 package cc
 
 import (

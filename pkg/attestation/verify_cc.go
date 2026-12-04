@@ -4,11 +4,11 @@
 // verify_cc.go is the bridge from this package's attestation POLICY (trust
 // tiers, CC-capable vs software mode, device tracking — see attestation.go)
 // to the one canonical hardware-attestation VERIFY primitive,
-// github.com/luxfi/cc/attest. There is no parallel verifier here: every
+// lux.network/cc/attest. There is no parallel verifier here: every
 // cryptographic check (AMD SEV-SNP vendor chain, NVIDIA GPU local-RIM) runs
 // inside cc/attest. This package only scores the verified result.
 //
-// Depending on the leaf cc module (not luxfi/mpc) keeps the confidential-AI
+// Depending on the leaf cc module (not lux.network/mpc) keeps the confidential-AI
 // system decoupled from the MPC custody system — attestation is an orthogonal
 // concern both consume.
 
@@ -20,8 +20,8 @@ import (
 	"fmt"
 	"time"
 
-	ccattest "github.com/luxfi/cc/attest"
-	ccnvidia "github.com/luxfi/cc/attest/nvidia"
+	ccattest "lux.network/cc/attest"
+	ccnvidia "lux.network/cc/attest/nvidia"
 )
 
 // VerifyCPUAttestation verifies a CPU TEE attestation quote by delegating to

@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/ai/pkg/attestation"
+	"lux.network/ai/pkg/attestation"
 )
 
 func TestNewVM(t *testing.T) {

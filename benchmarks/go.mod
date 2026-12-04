@@ -3,9 +3,9 @@ module benchmarks
 go 1.27.1
 
 require (
-	github.com/luxfi/database v1.19.3
-	github.com/luxfi/ids v1.2.9
-	github.com/luxfi/metric v1.5.1
+	lux.network/database v1.21.6
+	lux.network/ids v1.3.5
+	lux.network/metric v1.11.4
 )
 
 require (
@@ -43,16 +43,16 @@ require (
 	github.com/klauspost/compress v1.18.6 // indirect
 	github.com/klauspost/cpuid/v2 v2.3.0 // indirect
 	github.com/klauspost/crc32 v1.3.0 // indirect
-	github.com/luxfi/age v1.5.0 // indirect
-	github.com/luxfi/cache v1.2.1 // indirect
-	github.com/luxfi/compress v0.0.5 // indirect
-	github.com/luxfi/concurrent v0.0.3 // indirect
-	github.com/luxfi/crypto v1.19.0 // indirect
-	github.com/luxfi/log v1.4.3 // indirect
-	github.com/luxfi/math v1.4.0 // indirect
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/mock v0.1.1 // indirect
-	github.com/luxfi/zapdb v1.9.0 // indirect
+	lux.network/age v1.6.1 // indirect
+	lux.network/cache v1.3.6 // indirect
+	lux.network/compress v0.1.4 // indirect
+	lux.network/concurrent v0.1.3 // indirect
+	lux.network/crypto v1.20.14 // indirect
+	lux.network/log v1.6.4 // indirect
+	lux.network/math v1.5.4 // indirect
+	lux.network/math/big v0.1.1 // indirect
+	lux.network/mock v0.2.1 // indirect
+	lux.network/zapdb v1.10.8 // indirect
 	github.com/mattn/go-colorable v0.1.14 // indirect
 	github.com/mattn/go-isatty v0.0.21 // indirect
 	github.com/minio/crc64nvme v1.1.1 // indirect

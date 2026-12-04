@@ -11,8 +11,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/ai/pkg/attestation"
-	"github.com/luxfi/ai/pkg/rewards"
+	"lux.network/ai/pkg/attestation"
+	"lux.network/ai/pkg/rewards"
 )
 
 var (

@@ -32,7 +32,7 @@ lux-ai --version
 
 ```bash
 # Clone the repository
-git clone https://github.com/luxfi/ai.git
+git clone https://github.com/luxdao/ai.git
 cd ai
 
 # Build from source
@@ -46,13 +46,13 @@ sudo make install
 
 ```bash
 # Pull the official image
-docker pull luxfi/ai-miner:latest
+docker pull lux.network/ai-miner:latest
 
 # Run with GPU support
 docker run --gpus all -d \
   -e WALLET_ADDRESS=<YOUR_WALLET> \
   -v ~/.lux-ai:/data \
-  luxfi/ai-miner:latest
+  lux.network/ai-miner:latest
 ```
 
 ## Configuration

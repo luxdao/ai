@@ -7,7 +7,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/ai/pkg/miner/backend"
+	"lux.network/ai/pkg/miner/backend"
 )
 
 func TestName(t *testing.T) {

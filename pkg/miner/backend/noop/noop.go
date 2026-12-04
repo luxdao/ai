@@ -15,7 +15,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/luxfi/ai/pkg/miner/backend"
+	"lux.network/ai/pkg/miner/backend"
 )
 
 // DefaultEmbeddingDims matches the placeholder dim used by the pre-refactor

@@ -41,7 +41,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         footer: (
           <div className="flex flex-col gap-3 p-4 text-xs border-t border-border">
             <a
-              href="https://github.com/luxfi/ai"
+              href="https://github.com/luxdao/ai"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-muted-foreground hover:text-foreground transition-colors"
@@ -93,7 +93,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         },
         {
           text: 'GitHub',
-          url: 'https://github.com/luxfi/ai',
+          url: 'https://github.com/luxdao/ai',
           icon: <ExternalLink className="size-4" />,
           external: true,
         },

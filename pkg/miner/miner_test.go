@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/luxfi/ai/pkg/miner/backend"
-	"github.com/luxfi/ai/pkg/miner/backend/noop"
+	"lux.network/ai/pkg/miner/backend"
+	"lux.network/ai/pkg/miner/backend/noop"
 )
 
 func TestNewMiner(t *testing.T) {

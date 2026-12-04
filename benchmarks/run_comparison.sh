@@ -23,14 +23,14 @@ cd "${SCRIPT_DIR}"
 go test -c -o benchmark.test . 2>/dev/null || {
     echo "Creating go.mod for benchmarks..."
     cat > go.mod << 'EOF'
-module github.com/luxfi/ai/benchmarks
+module lux.network/ai/benchmarks
 
 go 1.25.5
 
 require (
-    github.com/luxfi/database v1.17.42
-    github.com/luxfi/ids v1.2.9
-    github.com/luxfi/metric v1.5.0
+    lux.network/database v1.17.42
+    lux.network/ids v1.2.9
+    lux.network/metric v1.5.0
 )
 EOF
     go mod tidy
