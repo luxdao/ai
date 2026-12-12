@@ -270,7 +270,13 @@ func (vm *VM) GetTask(taskID string) (*Task, error) {
 	if !ok {
 		return nil, ErrTaskNotFound
 	}
-	return task, nil
+	// A copy: the queue mutates the stored task under vm.mu, so handing out the
+	// pointer would let a caller read it while it changes.
+	c := *task
+	c.Input = append(json.RawMessage(nil), task.Input...)
+	c.Output = append(json.RawMessage(nil), task.Output...)
+	c.Proof = append([]byte(nil), task.Proof...)
+	return &c, nil
 }
 
 // SubmitResult submits a task result

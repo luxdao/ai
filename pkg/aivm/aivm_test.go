@@ -693,3 +693,21 @@ func TestConcurrentTaskSubmission(t *testing.T) {
 		t.Error("expected tasks to be submitted")
 	}
 }
+
+// GetTask hands out a copy, so a caller may read or change it while the queue
+// works on the stored task.
+func TestGetTaskReturnsACopy(t *testing.T) {
+	vm := NewVM()
+	if err := vm.SubmitTask(&Task{ID: "t", Type: TaskTypeInference, Model: "m", Input: json.RawMessage(`{"a":1}`), Fee: 1000}); err != nil {
+		t.Fatal(err)
+	}
+	a, err := vm.GetTask("t")
+	if err != nil {
+		t.Fatal(err)
+	}
+	a.Status, a.Input[2] = TaskStatusCompleted, 'z'
+	b, _ := vm.GetTask("t")
+	if b.Status != TaskStatusPending || string(b.Input) != `{"a":1}` {
+		t.Fatalf("stored task changed through the returned value: %s %s", b.Status, b.Input)
+	}
+}
