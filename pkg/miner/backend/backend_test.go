@@ -7,8 +7,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/luxfi/ai/pkg/miner/backend"
-	"github.com/luxfi/ai/pkg/miner/backend/noop"
+	"lux.network/ai/pkg/miner/backend"
+	"lux.network/ai/pkg/miner/backend/noop"
 )
 
 // TestInterfaceContract ensures the canonical in-tree backends implement

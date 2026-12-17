@@ -12,7 +12,7 @@ import (
 	"encoding/json"
 	"testing"
 
-	ccnvidia "github.com/luxfi/cc/attest/nvidia"
+	ccnvidia "lux.network/cc/attest/nvidia"
 )
 
 // signedRIM builds an ed25519-signed NVIDIA RIM in the wire format the
